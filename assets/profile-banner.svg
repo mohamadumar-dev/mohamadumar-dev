@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Mohamad Umar — Full-Stack Developer</title>
+  <desc id="desc">A dark navy developer portfolio banner with emerald and cyan accents.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071521"/>
+      <stop offset=".55" stop-color="#101d2b"/>
+      <stop offset="1" stop-color="#07111d"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#10b981"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#8aa3b8" stroke-opacity=".10" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="orb">
+      <stop offset="0" stop-color="#10b981" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="22" fill="url(#grid)"/>
+  <circle cx="1000" cy="165" r="270" fill="url(#orb)"/>
+  <path d="M0 305 C260 255 430 355 690 292 S1040 230 1200 275" fill="none" stroke="url(#glow)" stroke-opacity=".28" stroke-width="2"/>
+  <path d="M820 0L1200 0L1200 360" fill="none" stroke="#22d3ee" stroke-opacity=".18" stroke-width="1"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="86" y="92" fill="#6ee7b7" font-size="16" font-weight="700" letter-spacing="5">DEVELOPER PORTFOLIO</text>
+    <text x="82" y="169" fill="#f8fafc" font-size="58" font-weight="800" letter-spacing="-2">MOHAMAD UMAR</text>
+    <rect x="86" y="195" width="104" height="5" rx="2.5" fill="url(#glow)"/>
+    <text x="86" y="244" fill="#dbe7f1" font-size="25" font-weight="600">Full-Stack Developer</text>
+    <text x="86" y="280" fill="#9fb2c5" font-size="17">React  ·  Next.js  ·  Node.js  ·  PostgreSQL  ·  AI</text>
+    <g transform="translate(905 105)">
+      <circle cx="90" cy="75" r="76" fill="#0b1a27" stroke="#10b981" stroke-opacity=".55" stroke-width="2"/>
+      <circle cx="90" cy="75" r="57" fill="none" stroke="#22d3ee" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="5 8"/>
+      <path d="M58 55L90 35L122 55L122 95L90 115L58 95Z" fill="none" stroke="#6ee7b7" stroke-width="3"/>
+      <path d="M75 66L90 57L105 66L105 84L90 93L75 84Z" fill="#10b981" fill-opacity=".24" stroke="#22d3ee" stroke-width="2"/>
+      <circle cx="90" cy="75" r="6" fill="#6ee7b7"/>
+      <circle cx="25" cy="14" r="4" fill="#22d3ee"/>
+      <circle cx="157" cy="136" r="4" fill="#10b981"/>
+    </g>
+    <text x="1080" y="316" fill="#7f96aa" font-size="13" text-anchor="end" letter-spacing="2">SRI LANKA</text>
+  </g>
+</svg>
