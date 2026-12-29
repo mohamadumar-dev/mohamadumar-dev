@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" alt="Mohamad Umar — Full-Stack Developer" width="100%">
+<img src="./assets/image(20261229-091016).webp" alt="Mohamad Umar — Full-Stack Developer" width="100%">
 
 <br>
 
