@@ -96,9 +96,6 @@ I'm **Mohamad Umar**, a Full-Stack Developer interested in building modern, reli
 
 <img width="90%" src="https://streak-stats.demolab.com?user=mohamadumar-dev&hide_border=true&background=0B1220&ring=10B981&fire=22D3EE&currStreakLabel=6EE7B7&sideLabels=CBD5E1&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8" alt="GitHub contribution streak">
 
-<br>
-
-<img width="90%" src="./github-metrics.svg" alt="Additional GitHub metrics">
 
 </div>
 
